@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="OWScriptLogger">
+    <metadata>
+        <name>OWScriptLogger</name>
+        <version>1.1.1</version>
+        <status>community</status>
+        <copyright>Copyright (C) Open-Wide; Copyright (C) 2026 7x</copyright>
+        <license>see the LICENSE file</license>
+        <info_url>https://github.com/se7enxweb/OWScriptLogger</info_url>
+    </metadata>
+</extension>

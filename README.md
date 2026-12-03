@@ -47,3 +47,5 @@ Installation
 
 1. Activate the extension OWScriptLogger.
 2. Clear cache and regenerate autoloads.
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
