@@ -193,7 +193,6 @@ class OWScriptLogger extends eZPersistentObject {
                 break;
 
             case self::NOTICELOG :
-            default :
                 if ( !$isWebOutput ) {
                     self::cliNotice( $msg, $highlight );
                 } else {
